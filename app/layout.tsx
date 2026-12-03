@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Rafat Ahmed — Software Engineer",
     description: "Full-stack engineer: React, Next.js, Node.js, TypeScript, Firebase. Currently at Resonian INC.",
-    images: ["/assets/avatar.jpg"],
+    images: ["/assets/rafat-ahmed.jpg"],
     type: "website",
   },
 };

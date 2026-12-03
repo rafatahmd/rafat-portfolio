@@ -188,7 +188,7 @@ export default function Home() {
             <div className="portrait">
               <div className="portrait-glow" />
               <div className="portrait-frame">
-                <Image src="/assets/avatar.jpg" alt="Portrait of Rafat Ahmed" width={400} height={400} priority />
+                <Image src="/assets/rafat-ahmed.jpg" alt="Portrait of Rafat Ahmed" width={400} height={400} priority />
               </div>
               <span className="chip chip-1">⚛ React</span>
               <span className="chip chip-2">▲ Next.js</span>
