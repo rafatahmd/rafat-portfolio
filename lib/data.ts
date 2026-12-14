@@ -112,9 +112,11 @@ export const featured: Featured[] = [
     points: [
       "TypeScript monorepo: React + Vite client and an Express + Prisma + MySQL API with JWT auth and role-based permissions.",
       "Transactional flows are the source of truth: orders, payments, stock and supplier ledgers roll up into P&L and cash reports.",
-      "20+ modules including CRM 360, leads & follow-ups, returns, low-stock alerts, audit log, CSV reports and Pathao Courier booking.",
+      "AI voice order assistant: staff speak an order in Bangla, English or both; Claude reads the transcript, searches the product catalogue with a tool and fills in the order form, finding or creating the customer by phone.",
+      "Real-time WhatsApp Business voice calls in the browser over WebRTC, a WhatsApp + Messenger inbox, and 6 courier APIs with a fraud / delivery success-rate check.",
+      "25+ modules including CRM 360, leads & follow-ups, failed-order recovery, returns, audit log, reports and a WooCommerce sync plugin.",
     ],
-    tags: ["React", "TypeScript", "Vite", "Express", "Prisma", "MySQL", "TanStack", "shadcn/ui", "Zod"],
+    tags: ["React", "TypeScript", "Vite", "Express", "Prisma", "MySQL", "Claude API", "Web Speech API", "WebRTC", "Zod"],
     art: "erp",
     live: "https://ems-erp-pi.vercel.app",
   },
@@ -135,6 +137,12 @@ export const featured: Featured[] = [
 export type Project = { title: string; desc: string; tags: string[]; live?: string; repo?: string };
 
 export const projects: Project[] = [
+  {
+    title: "Voice Order Agent",
+    repo: "https://github.com/rafatahmd/voice-order-agent",
+    desc: "Real-time voice AI assistant for order support: speech-to-text, Claude streamed over WebSockets with order tools, sentence-level text-to-speech and barge-in, with a live latency panel.",
+    tags: ["TypeScript", "Node.js", "Claude API", "WebSockets", "Web Speech API"],
+  },
   {
     title: "Doctor Tracker",
     live: "https://doctor-tracker-frontend-sable.vercel.app",
